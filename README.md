@@ -4,5 +4,5 @@
 I keep going to IKEA and not knowing how much space I have at home, this android app solves this.
 
 <p align="center">
-  <img src="./assets/demo.png" alt="Alt Text" width="300" height="200">
+  <img src="./assets/demo.png" alt="Alt Text" width="300">
 </p>

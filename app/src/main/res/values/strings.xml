@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Drastic</string>
+    <string name="projects_title">Projects</string>
+    <string name="new_project">New</string>
+    <string name="new_project_title">New measurement</string>
+    <string name="source_camera">Camera</string>
+    <string name="source_gallery">Gallery</string>
+    <string name="add">Add</string>
+    <string name="line">Line</string>
+    <string name="edit">Edit</string>
+    <string name="save_image">Save image</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="length_hint">Length</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_m">m</string>
+    <string name="tap_first_point">Tap to place the first point</string>
+    <string name="tap_second_point">Tap to place the second point</string>
+    <string name="saved_to_gallery">Saved to gallery</string>
+    <string name="save_failed">Could not save image</string>
+    <string name="empty_projects">No projects yet.\nTap New to take a photo and start measuring.</string>
+    <string name="project_name_dialog_title">Project name</string>
+    <string name="untitled">Untitled</string>
+    <string name="delete_project_title">Delete project?</string>
+    <string name="delete_project_message">This will permanently remove the image and its measurements.</string>
+    <string name="permission_camera_denied">Camera permission is required to take a photo.</string>
+    <string name="default_project_name">Measurement</string>
+</resources>

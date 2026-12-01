@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+.gradle.lockfile
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+.cxx/
+
+# Local configuration
+local.properties
+
+# APK / AAB / keystores
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+
+# Captured output
+captures/
+
+# NDK
+obj/
+
+# Android Profiling
+*.hprof
